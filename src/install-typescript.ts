@@ -1,4 +1,4 @@
-let message: string = 'Hello,TypeScript';
+let message: string = 'Hello,Ts-node!';
 
 console.log({message});
 
